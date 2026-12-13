@@ -1,0 +1,6 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Batch2EmployeeDetails/.vs/Batch2EmployeeDetails.slnx
+/Batch2EmployeeDetails/obj/Debug/net10.0
